@@ -1,0 +1,9 @@
+# k-terminal-emulator
+
+**规划中 · Planned** · K1258 · P3 · [MIT](LICENSE)
+
+K 语言的虚拟终端状态机库，属于「用户界面 / 终端界面」。当前提供设计和验收计划，尚无可导入实现或已通过的测试。
+
+[独立设计](DESIGN.md) · [接口规划](API.md) · [验收用例](ACCEPTANCE.md) · [同领域清单](https://github.com/kense-labs/kense/tree/main/ecosystem/tracks/terminal.md) · [生态主仓库](https://github.com/kense-labs/kense/tree/main/ecosystem)
+
+This is a proposed K library. No runtime or release is available yet.
