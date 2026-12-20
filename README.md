@@ -1,6 +1,6 @@
 # k-terminal-emulator
 
-K1258 · 虚拟终端状态机 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1258 · 虚拟终端状态机 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 虚拟终端 VT100 状态机，逐字节解析可打印字符、回车换行与 ESC/CSI 序列，截断序列安全保持中间态而不污染屏幕字符。
 
@@ -11,7 +11,7 @@ K1258 · 虚拟终端状态机 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_emulator;`：
 
 ```sh
-k add kense-labs/k-terminal-emulator --version "^0.1.0"
+k add kense-labs/k-terminal-emulator --version "^0.1.1"
 k lock
 k audit
 ```
