@@ -14,5 +14,11 @@ fn main() {
     let er = terminal_emulator::feed_bytes(bad, "x");
     assert(!er.ok && er.rc == 1);
     assert(terminal_emulator::emulator_diagnostic(er.rc) == "invalid_emulator_columns");
+    assert(terminal_emulator::emulator_diagnostic(0) == "ok");
+    assert(terminal_emulator::emulator_diagnostic(1) == "invalid_emulator_columns");
+    assert(terminal_emulator::emulator_diagnostic(99) == "unknown_error");
+    var cov_em = terminal_emulator::EmuState { cols: 4, .. };
+    let cov_nl = terminal_emulator::feed_bytes(cov_em, "abcd\nef");
+    assert(cov_nl.ok && cov_nl.printed == 6 && cov_em.row == 2 && cov_em.col == 2);
     print("E2E OK");
 }
