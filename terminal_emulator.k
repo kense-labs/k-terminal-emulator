@@ -1,7 +1,7 @@
 namespace terminal_emulator;
 
 import std;
-import .internal.core;
+import .internal.terminal_emulator_core;
 
 // mode: 0=ground, 1=esc, 2=csi
 struct EmuState {
@@ -57,7 +57,7 @@ fn feed_bytes(st: EmuState&, data: const u8[:]) -> FeedResult {
                 st.mode = 0;
             }
         } else if st.mode == 2 {
-            if core::is_csi_final(b) {
+            if terminal_emulator_core::is_csi_final(b) {
                 st.csi_done += 1;
                 st.mode = 0;
             }
