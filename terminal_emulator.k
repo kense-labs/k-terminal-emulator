@@ -20,13 +20,13 @@ struct FeedResult {
     mode:    i64  = 0,
 }
 
-fn emulator_diagnostic(rc: i64) -> const u8[:] {
+inline fn emulator_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_emulator_columns"; }
     return "unknown_error";
 }
 
-fn feed_bytes(st: EmuState&, data: const u8[:]) -> FeedResult {
+inline fn feed_bytes(st: EmuState&, data: const u8[:]) -> FeedResult {
     if st.cols <= 0 || st.mode < 0 || st.mode > 2 {
         return FeedResult { ok: false, rc: 1, .. };
     }
